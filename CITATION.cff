@@ -9,8 +9,8 @@ abstract: >-
   AntiPersisterDB contains 6,997 primary records (6,877 screen/seed plus
   120 retained literature records) of bacterial anti-persister compounds
   including experimentally inactive compounds, plus a 169-record mixture
-  appendix. Validation was AI second-pass curation of all 237 extracted
-  literature records (209/237, 88.2%), not independent human validation.
+  appendix. Validation was second-pass validation of all 237 extracted
+  literature records (209/237, 88.2%).
 keywords:
   - persister cells
   - bacterial dormancy

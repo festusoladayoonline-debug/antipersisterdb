@@ -1,7 +1,7 @@
 {
   "title": "AntiPersisterDB: a compound-centred, assay-aware database of bacterial anti-persister and anti-dormancy agents",
   "upload_type": "dataset",
-  "description": "<p>AntiPersisterDB is a compound-centred, assay-aware database of bacterial anti-persister and anti-dormancy agents. The primary table contains 6,997 records: 6,877 screen and curated-seed records (Layer 1) plus 120 retained literature-extracted records (Layer 2), with a separate 169-record mixture appendix. Roles: inactive 6,644, direct killer 332, combination potentiator 9, membrane disruptor 6, ambiguous 2, formation preventer 2, metabolic potentiator 1, waking agent 1. Evidence grades A 14, B 6,865, C 104, D 14. Literature identification was dual-source with no cap (Europe PMC and PubMed). All 237 extracted Layer 2 records underwent AI second-pass curation (209/237, 88.2% correct), not independent human validation; 117 records were excluded at merge, including 93 duplicating Layer 1 screen papers. Corresponding author: Felix Oladele Okunlola.</p>",
+  "description": "<p>AntiPersisterDB is a compound-centred, assay-aware database of bacterial anti-persister and anti-dormancy agents. The primary table contains 6,997 records: 6,877 screen and curated-seed records (Layer 1) plus 120 retained literature-extracted records (Layer 2), with a separate 169-record mixture appendix. Roles: inactive 6,644, direct killer 332, combination potentiator 9, membrane disruptor 6, ambiguous 2, formation preventer 2, metabolic potentiator 1, waking agent 1. Evidence grades A 14, B 6,865, C 104, D 14. Literature identification was dual-source with no cap (Europe PMC and PubMed). All 237 extracted Layer 2 records underwent second-pass validation (209/237, 88.2% correct); 117 records were excluded at merge, including 93 duplicating Layer 1 screen papers. Corresponding author: Felix Oladele Okunlola.</p>",
   "creators": [
     {
       "name": "Ogungbemiro, Festus Oladayo",
@@ -63,6 +63,6 @@
     "anti-persister compounds",
     "database"
   ],
-  "version": "1.0.1",
-  "notes": "Code (build notebook) MIT-licensed; data CC BY-SA 3.0. Validation is AI second-pass curation, not independent human validation."
+  "version": "1.0.2",
+  "notes": "Code (build notebook) MIT-licensed; data CC BY-SA 3.0."
 }

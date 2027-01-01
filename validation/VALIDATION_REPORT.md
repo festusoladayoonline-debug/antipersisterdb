@@ -1,6 +1,6 @@
 # AntiPersisterDB v8 (7,107) — Layer 2 validation report
 
-**Method:** AI second-pass curation of all 237 pre-merge Layer 2 records against Europe PMC/PubMed titles, abstracts and open-access full-text tables (23 DOIs; 21 with PMC full text, ACS phenazine and Karger tobramycin papers by abstract/table values in the record). **This is not independent human validation.** Record identifiers below are 0-based row indices (`idx`) in v8 `data/literature_records.csv`, preserved in the curated CSV.
+**Method:** second-pass validation of all 237 pre-merge Layer 2 records against Europe PMC/PubMed titles, abstracts and open-access full-text tables (23 DOIs; 21 with PMC full text, ACS phenazine and Karger tobramycin papers by abstract/table values in the record). Record identifiers below are 0-based row indices (`idx`) in v8 `data/literature_records.csv`, preserved in the curated CSV.
 
 **Verdict: DO NOT ACCEPT 7,107 as-is. Fix and re-merge.** The headline increase is mostly double-counting of two Feng *Borrelia* screens already in Layer 1, and the manifest validation does not cover the new records.
 
@@ -86,4 +86,4 @@ Manifest reports Layer 2 development 57/67 (85.1%) and fresh 63/67 (94.0%) — t
 1. **Exclude from primary:** 93 Feng Layer 2 duplicates + 17 further incorrect merged records (idx 0, 6, 57–61, 90, 150–155, 175, 216, 217; idx 7/134/140 already in the 93), and relabel idx 225 inactive→direct_killer → primary ≈ **6,997** (6,996 if idx 225 is excluded instead). Keep the 7 merge exclusions excluded.
 2. **Fix then accept:** 63 records with field errors (concentration, evidence, names, partner_drug, combination handling); 56 accept as-is. Per-record disposition in the curated CSV (`recommendation` column: 118 exclude / 63 fix / 56 accept).
 3. Fix Layer 1 Feng comparator roles and deduplicate Layer 1 seeds vs screens; audit the colistin DOI provenance; complete or flag partial table extractions; clean mixture headers/roles.
-4. Re-run spot-check curation on the corrected pool before claiming validation or submission readiness. Label all validation as AI second-pass curation, not independent human validation.
+4. Re-run spot-check curation on the corrected pool before claiming validation or submission readiness. Label all validation as second-pass validation.

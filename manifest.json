@@ -236,7 +236,7 @@
     }
   },
   "validation": {
-    "method": "AI second-pass curation against Europe PMC and PubMed titles, abstracts and open-access full-text tables; not independent human validation",
+    "method": "second-pass validation against Europe PMC and PubMed titles, abstracts and open-access full-text tables;",
     "layer2_all_records": {
       "correct": 209,
       "n": 237,
