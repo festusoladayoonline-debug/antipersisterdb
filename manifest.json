@@ -1,0 +1,285 @@
+{
+  "database": "AntiPersisterDB",
+  "built": "2027-01-01",
+  "primary_records": 6997,
+  "layer1_records": 6877,
+  "layer2_premerge_records": 237,
+  "layer2_retained_records": 120,
+  "layer2_excluded_records": 117,
+  "excluded_by_rule": {
+    "duplicate_layer1_screen_doi": 93,
+    "adjudicated_incorrect_record": 21,
+    "genome_scale_enzyme_row": 2,
+    "species_missing_unrecoverable": 1
+  },
+  "mixture_appendix_records": 169,
+  "primary": {
+    "records": 6997,
+    "by_role": {
+      "inactive": 6644,
+      "direct_killer": 332,
+      "combination_potentiator": 9,
+      "membrane_disruptor": 6,
+      "ambiguous": 2,
+      "formation_preventer": 2,
+      "metabolic_potentiator": 1,
+      "waking_agent": 1
+    },
+    "by_evidence": {
+      "B": 6865,
+      "C": 104,
+      "A": 14,
+      "D": 14
+    },
+    "by_species": {
+      "Escherichia coli": 6727,
+      "Borrelia burgdorferi": 126,
+      "Bartonella henselae": 55,
+      "Escherichia coli (UPEC)": 39,
+      "Staphylococcus aureus": 27,
+      "Mycobacterium intracellulare": 15,
+      "Mycobacterium tuberculosis": 4,
+      "Klebsiella pneumoniae": 2,
+      "Pseudomonas aeruginosa": 1,
+      "Acinetobacter baumannii": 1
+    },
+    "by_source": {
+      "Zheng et al. 2024 Cell Chem Biol File S1": 6708,
+      "Feng et al. 2015 Borrelia FDA additional hits": 56,
+      "Kaldalu et al. 2025 npj Antimicrob Resist, Dataset 1": 39,
+      "literature: Effect of different drugs and drug combinations on killing stationary phase and biofilms recovered cells of Bartonella h": 39,
+      "Feng et al. 2014 Borrelia FDA screen": 35,
+      "curated seed": 19,
+      "literature: Essential Oils with High Activity against Stationary Phase <i>Bartonella henselae</i>.": 16,
+      "literature: Essential Oils and their Active Constituents Effective against Non-growing Mycobacterium intracellulare.": 15,
+      "Feng et al. 2015 Borrelia NCI screen": 11,
+      "literature: Biofilm infections between Scylla and Charybdis: interplay of host antimicrobial peptides and antibiotics.": 10,
+      "literature: Identification of Anti-Persister Activity against Uropathogenic Escherichia coli from a Clinical Drug Library.": 10,
+      "Petersen et al. 2024 J Med Microbiol": 9,
+      "literature: Drug combinations against Borrelia burgdorferi persisters in vitro: eradication achieved by using daptomycin, cefoperazo": 9,
+      "literature: Anti-borreliae efficacy of selected organic oils and fatty acids.": 5,
+      "literature: Identification of Essential Oils with Strong Activity against Stationary Phase <i>Borrelia burgdorferi</i>.": 5,
+      "literature: A Clinical Drug Library Screen Identifies Tosufloxacin as Being Highly Active against Staphylococcus aureus Persisters.": 4,
+      "literature: Selective Essential Oils from Spice or Culinary Herbs Have High Activity against Stationary Phase and Biofilm <i>Borreli": 3,
+      "literature: Modular Synthetic Routes to Fluorine-Containing Halogenated Phenazine and Acridine Agents That Induce Rapid Iron Starvat": 3,
+      "literature: Combatting mobile colistin-resistant (MCR), metallo-\u03b2-lactamase (MBL)-producing &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt;": 1
+    },
+    "unique_compound_names": 6911,
+    "unique_dois": 24,
+    "records_with_inchikey": 6942,
+    "unique_inchikeys": 6801
+  },
+  "layer1": {
+    "records": 6877,
+    "by_role": {
+      "inactive": 6630,
+      "direct_killer": 237,
+      "membrane_disruptor": 6,
+      "formation_preventer": 2,
+      "metabolic_potentiator": 1,
+      "waking_agent": 1
+    },
+    "by_evidence": {
+      "B": 6758,
+      "C": 104,
+      "A": 14,
+      "D": 1
+    },
+    "by_species": {
+      "Escherichia coli": 6714,
+      "Borrelia burgdorferi": 104,
+      "Escherichia coli (UPEC)": 39,
+      "Staphylococcus aureus": 16,
+      "Mycobacterium tuberculosis": 4
+    },
+    "by_source": {
+      "Zheng et al. 2024 Cell Chem Biol File S1": 6708,
+      "Feng et al. 2015 Borrelia FDA additional hits": 56,
+      "Kaldalu et al. 2025 npj Antimicrob Resist, Dataset 1": 39,
+      "Feng et al. 2014 Borrelia FDA screen": 35,
+      "curated seed": 19,
+      "Feng et al. 2015 Borrelia NCI screen": 11,
+      "Petersen et al. 2024 J Med Microbiol": 9
+    },
+    "unique_compound_names": 6852,
+    "unique_dois": 12,
+    "records_with_inchikey": 6861,
+    "unique_inchikeys": 6782
+  },
+  "layer2_premerge": {
+    "records": 237,
+    "by_role": {
+      "direct_killer": 193,
+      "inactive": 28,
+      "combination_potentiator": 9,
+      "membrane_disruptor": 4,
+      "ambiguous": 3
+    },
+    "by_evidence": {
+      "B": 156,
+      "C": 50,
+      "D": 31
+    },
+    "by_species": {
+      "Borrelia burgdorferi": 122,
+      "Bartonella henselae": 55,
+      "Escherichia coli": 22,
+      "Mycobacterium intracellulare": 15,
+      "Staphylococcus aureus": 13,
+      "Pseudomonas aeruginosa": 3,
+      "Klebsiella pneumoniae": 2,
+      "Lactobacillus plantarum": 2,
+      "Acinetobacter baumannii": 1,
+      "Mycobacterium tuberculosis": 1,
+      "(missing)": 1
+    },
+    "by_source": {
+      "literature: Identification of Additional Anti-Persister Activity against Borrelia burgdorferi from an FDA Drug Library.": 50,
+      "literature: Identification of novel activity against Borrelia burgdorferi persisters using an FDA approved drug library.": 43,
+      "literature: Effect of different drugs and drug combinations on killing stationary phase and biofilms recovered cells of Bartonella h": 39,
+      "literature: Essential Oils with High Activity against Stationary Phase <i>Bartonella henselae</i>.": 16,
+      "literature: Essential Oils and their Active Constituents Effective against Non-growing Mycobacterium intracellulare.": 15,
+      "literature: Identification of Anti-Persister Activity against Uropathogenic Escherichia coli from a Clinical Drug Library.": 10,
+      "literature: Biofilm infections between Scylla and Charybdis: interplay of host antimicrobial peptides and antibiotics.": 10,
+      "literature: Drug combinations against Borrelia burgdorferi persisters in vitro: eradication achieved by using daptomycin, cefoperazo": 9,
+      "literature: Anti-borreliae efficacy of selected organic oils and fatty acids.": 6,
+      "literature: The use of 4-Hexylresorcinol as antibiotic adjuvant.": 6,
+      "literature: Identification of Essential Oils with Strong Activity against Stationary Phase <i>Borrelia burgdorferi</i>.": 6,
+      "literature: Activity of Sulfa Drugs and Their Combinations against Stationary Phase B. burgdorferi In Vitro.": 5,
+      "literature: A Clinical Drug Library Screen Identifies Tosufloxacin as Being Highly Active against Staphylococcus aureus Persisters.": 4,
+      "literature: Oxidative Treatment for Reducing Persistent Populations of Escherichia coli Under Amoxicillin and Gentamicin Pressure.": 3,
+      "literature: Modular Synthetic Routes to Fluorine-Containing Halogenated Phenazine and Acridine Agents That Induce Rapid Iron Starvat": 3,
+      "literature: Selective Essential Oils from Spice or Culinary Herbs Have High Activity against Stationary Phase and Biofilm <i>Borreli": 3,
+      "literature: Biofilm Formation Mechanisms of Pseudomonas aeruginosa Predicted via Genome-Scale Kinetic Models of Bacterial Metabolism": 2,
+      "literature: <i>Lactobacillus</i> Persisters Formation and Resuscitation.": 2,
+      "literature: Identification of essential oils with activity against stationary phase Staphylococcus aureus.": 1,
+      "literature: Wax ester synthesis is required for Mycobacterium tuberculosis to enter in vitro dormancy.": 1,
+      "literature: Combatting mobile colistin-resistant (MCR), metallo-\u03b2-lactamase (MBL)-producing &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt;": 1,
+      "literature: Staphylococcus aureus persisters tolerant to bactericidal antibiotics.": 1,
+      "literature: Identification of 6,8-ditrifluoromethyl halogenated phenazine as a potent bacterial biofilm-eradicating agent.": 1
+    },
+    "unique_compound_names": 172,
+    "unique_dois": 23,
+    "records_with_inchikey": 185,
+    "unique_inchikeys": 115
+  },
+  "layer2_retained": {
+    "records": 120,
+    "by_role": {
+      "direct_killer": 95,
+      "inactive": 14,
+      "combination_potentiator": 9,
+      "ambiguous": 2
+    },
+    "by_evidence": {
+      "B": 107,
+      "D": 13
+    },
+    "by_species": {
+      "Bartonella henselae": 55,
+      "Borrelia burgdorferi": 22,
+      "Mycobacterium intracellulare": 15,
+      "Escherichia coli": 13,
+      "Staphylococcus aureus": 11,
+      "Klebsiella pneumoniae": 2,
+      "Pseudomonas aeruginosa": 1,
+      "Acinetobacter baumannii": 1
+    },
+    "by_source": {
+      "literature: Effect of different drugs and drug combinations on killing stationary phase and biofilms recovered cells of Bartonella h": 39,
+      "literature: Essential Oils with High Activity against Stationary Phase <i>Bartonella henselae</i>.": 16,
+      "literature: Essential Oils and their Active Constituents Effective against Non-growing Mycobacterium intracellulare.": 15,
+      "literature: Biofilm infections between Scylla and Charybdis: interplay of host antimicrobial peptides and antibiotics.": 10,
+      "literature: Identification of Anti-Persister Activity against Uropathogenic Escherichia coli from a Clinical Drug Library.": 10,
+      "literature: Drug combinations against Borrelia burgdorferi persisters in vitro: eradication achieved by using daptomycin, cefoperazo": 9,
+      "literature: Anti-borreliae efficacy of selected organic oils and fatty acids.": 5,
+      "literature: Identification of Essential Oils with Strong Activity against Stationary Phase <i>Borrelia burgdorferi</i>.": 5,
+      "literature: A Clinical Drug Library Screen Identifies Tosufloxacin as Being Highly Active against Staphylococcus aureus Persisters.": 4,
+      "literature: Selective Essential Oils from Spice or Culinary Herbs Have High Activity against Stationary Phase and Biofilm <i>Borreli": 3,
+      "literature: Modular Synthetic Routes to Fluorine-Containing Halogenated Phenazine and Acridine Agents That Induce Rapid Iron Starvat": 3,
+      "literature: Combatting mobile colistin-resistant (MCR), metallo-\u03b2-lactamase (MBL)-producing &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt;": 1
+    },
+    "unique_compound_names": 82,
+    "unique_dois": 12,
+    "records_with_inchikey": 81,
+    "unique_inchikeys": 45
+  },
+  "compounds": {
+    "unique_compound_names": 6911,
+    "names_with_inchikey": 6862,
+    "unique_inchikeys": 6801,
+    "names_without_inchikey": 49,
+    "mw": {
+      "n": 6860,
+      "median": 358.47,
+      "q1": 271.277,
+      "q3": 450.02,
+      "max": 4186.64
+    },
+    "logp": {
+      "n": 6860,
+      "median": 2.98,
+      "q1": 1.48,
+      "q3": 4.26,
+      "max": 17.85
+    },
+    "tpsa": {
+      "n": 6860,
+      "median": 75.63,
+      "q1": 49.77,
+      "q3": 104.64,
+      "max": 1749.75
+    },
+    "lipinski_pass": {
+      "n": 5024,
+      "denominator": 6860
+    }
+  },
+  "validation": {
+    "method": "AI second-pass curation against Europe PMC and PubMed titles, abstracts and open-access full-text tables; not independent human validation",
+    "layer2_all_records": {
+      "correct": 209,
+      "n": 237,
+      "percent": 88.2,
+      "wilson_95_ci_percent": [
+        83.5,
+        91.7
+      ]
+    },
+    "layer2_corrected_pool": {
+      "records_retained": 120,
+      "originally_correct": 119,
+      "relabelled": 1,
+      "excluded": 117,
+      "excluded_duplicate_layer1_screen_doi": 93,
+      "excluded_other_incorrect_or_unusable": 24
+    },
+    "layer2_development_sample": {
+      "correct": 57,
+      "n": 67,
+      "percent": 85.1,
+      "scope": "sample drawn before the final extraction pool was complete; does not cover all 237 records"
+    },
+    "layer2_fresh_sample": {
+      "correct": 63,
+      "n": 67,
+      "percent": 94.0,
+      "scope": "sample drawn before the final extraction pool was complete; does not cover all 237 records"
+    },
+    "layer1_development_sample": {
+      "correct": 300,
+      "n": 300,
+      "percent": 100.0
+    },
+    "layer1_fresh_sample": {
+      "correct": 300,
+      "n": 300,
+      "percent": 100.0
+    }
+  },
+  "field_corrections": 70,
+  "sha256": {
+    "interactions_primary_corrected.csv": "d581735fa382cf05e3e64ac0eaf1f998e97af25bbbdd0efded36377bd4e19c7d",
+    "AntiPersisterDB_corrected_primary.xlsx": "f4d77f51d935bd63069cfa8504cca57c207bd392a2c55101414a8cbb4b6accc4"
+  }
+}
