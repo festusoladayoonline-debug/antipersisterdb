@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use AntiPersisterDB, please cite it as below."
+title: "AntiPersisterDB: a compound-centred, assay-aware database of bacterial anti-persister and anti-dormancy agents"
+type: dataset
+version: "1.0.0"
+date-released: "2027-01-01"
+license: CC-BY-SA-3.0
+abstract: >-
+  AntiPersisterDB contains 6,997 primary records (6,877 screen/seed plus
+  120 retained literature records) of bacterial anti-persister compounds
+  including experimentally inactive compounds, plus a 169-record mixture
+  appendix. Validation was AI second-pass curation of all 237 extracted
+  literature records (209/237, 88.2%), not independent human validation.
+keywords:
+  - persister cells
+  - bacterial dormancy
+  - antibiotic tolerance
+  - anti-persister compounds
+  - database
+authors:
+  - family-names: "Ogungbemiro"
+    given-names: "Festus Oladayo"
+    orcid: "https://orcid.org/0009-0003-2322-9887"
+    affiliation: "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+  - family-names: "Okunlola"
+    given-names: "Felix Oladele"
+    orcid: "https://orcid.org/0000-0002-5471-2375"
+    affiliation: "Department of Biochemistry, Nile University of Nigeria, Abuja, Nigeria"
+  - family-names: "Onyekwere"
+    given-names: "Love Amarachi"
+    orcid: "https://orcid.org/0009-0001-9876-2585"
+    affiliation: "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+  - family-names: "Anebi"
+    given-names: "Jane Oowo"
+    orcid: "https://orcid.org/0009-0007-8914-8851"
+    affiliation: "Department of Chemistry, Benue State University, Makurdi, Nigeria"
+  - family-names: "Olajide"
+    given-names: "Peace Abiodun"
+    orcid: "https://orcid.org/0000-0002-7818-5223"
+    affiliation: "Department of Natural Sciences, Precious Cornerstone University, Ibadan, Nigeria"
+  - family-names: "Tsegba"
+    given-names: "Torkuma Solomon"
+    orcid: "https://orcid.org/0009-0002-4743-3383"
+    affiliation: "Department of Chemistry, Benue State University, Makurdi, Nigeria"
+  - family-names: "Labulo"
+    given-names: "Ayomide Hassan"
+    orcid: "https://orcid.org/0000-0003-3236-5576"
+    affiliation: "Department of Chemistry, Federal University of Lafia, Nigeria"
+  - family-names: "Ogunleye"
+    given-names: "Joshua Afolabi"
+    orcid: "https://orcid.org/0009-0000-4438-6337"
+    affiliation: "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+  - family-names: "Targba"
+    given-names: "Sesugh Henry"
+    orcid: "https://orcid.org/0009-0009-0733-1463"
+    affiliation: "Benue State University, Makurdi, Nigeria"
+  - family-names: "Pereira"
+    given-names: "Evna"
+    orcid: "https://orcid.org/0009-0009-5109-3546"
+    affiliation: "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
