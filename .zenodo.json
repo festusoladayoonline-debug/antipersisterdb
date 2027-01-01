@@ -1,0 +1,68 @@
+{
+  "title": "AntiPersisterDB: a compound-centred, assay-aware database of bacterial anti-persister and anti-dormancy agents",
+  "upload_type": "dataset",
+  "description": "<p>AntiPersisterDB is a compound-centred, assay-aware database of bacterial anti-persister and anti-dormancy agents. The primary table contains 6,997 records: 6,877 screen and curated-seed records (Layer 1) plus 120 retained literature-extracted records (Layer 2), with a separate 169-record mixture appendix. Roles: inactive 6,644, direct killer 332, combination potentiator 9, membrane disruptor 6, ambiguous 2, formation preventer 2, metabolic potentiator 1, waking agent 1. Evidence grades A 14, B 6,865, C 104, D 14. Literature identification was dual-source with no cap (Europe PMC and PubMed). All 237 extracted Layer 2 records underwent AI second-pass curation (209/237, 88.2% correct), not independent human validation; 117 records were excluded at merge, including 93 duplicating Layer 1 screen papers. Corresponding author: Felix Oladele Okunlola.</p>",
+  "creators": [
+    {
+      "name": "Ogungbemiro, Festus Oladayo",
+      "orcid": "0009-0003-2322-9887",
+      "affiliation": "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+    },
+    {
+      "name": "Okunlola, Felix Oladele",
+      "orcid": "0000-0002-5471-2375",
+      "affiliation": "Department of Biochemistry, Nile University of Nigeria, Abuja, Nigeria"
+    },
+    {
+      "name": "Onyekwere, Love Amarachi",
+      "orcid": "0009-0001-9876-2585",
+      "affiliation": "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+    },
+    {
+      "name": "Anebi, Jane Oowo",
+      "orcid": "0009-0007-8914-8851",
+      "affiliation": "Department of Chemistry, Benue State University, Makurdi, Nigeria"
+    },
+    {
+      "name": "Olajide, Peace Abiodun",
+      "orcid": "0000-0002-7818-5223",
+      "affiliation": "Department of Natural Sciences, Precious Cornerstone University, Ibadan, Nigeria"
+    },
+    {
+      "name": "Tsegba, Torkuma Solomon",
+      "orcid": "0009-0002-4743-3383",
+      "affiliation": "Department of Chemistry, Benue State University, Makurdi, Nigeria"
+    },
+    {
+      "name": "Labulo, Ayomide Hassan",
+      "orcid": "0000-0003-3236-5576",
+      "affiliation": "Department of Chemistry, Federal University of Lafia, Nigeria"
+    },
+    {
+      "name": "Ogunleye, Joshua Afolabi",
+      "orcid": "0009-0000-4438-6337",
+      "affiliation": "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+    },
+    {
+      "name": "Targba, Sesugh Henry",
+      "orcid": "0009-0009-0733-1463",
+      "affiliation": "Benue State University, Makurdi, Nigeria"
+    },
+    {
+      "name": "Pereira, Evna",
+      "orcid": "0009-0009-5109-3546",
+      "affiliation": "ECTS - Higher School of Health Science and Technology, University Center of Lisbon - Lusófona University, Lisbon, Portugal"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-sa-3.0",
+  "keywords": [
+    "persister cells",
+    "bacterial dormancy",
+    "antibiotic tolerance",
+    "anti-persister compounds",
+    "database"
+  ],
+  "version": "1.0.0",
+  "notes": "Code (build notebook) MIT-licensed; data CC BY-SA 3.0. Validation is AI second-pass curation, not independent human validation."
+}
