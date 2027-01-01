@@ -1,0 +1,71 @@
+layer,compound,doi,field,before,after
+layer1,Amoxicilline,10.1038/emi.2014.53,compound_name,Amoxicilline,Amoxicillin
+layer1,Cefuroximee,10.1038/emi.2014.53,compound_name,Cefuroximee,Cefuroxime
+layer1,Clarithromycine,10.1038/emi.2014.53,compound_name,Clarithromycine,Clarithromycin
+layer1,Azithromycine,10.1038/emi.2014.53,compound_name,Azithromycine,Azithromycin
+layer1,Amoxicillin,10.1038/emi.2014.53,role,direct_killer,inactive: mean residual viability >=70%
+layer1,Doxycycline,10.1038/emi.2014.53,role,direct_killer,inactive: mean residual viability >=70%
+layer1,Penicillin G,10.1038/emi.2014.53,role,direct_killer,inactive: mean residual viability >=70%
+layer1,Azithromycin,10.1038/emi.2014.53,role,direct_killer,inactive: mean residual viability >=70%
+layer1,Doxycycline,10.3390/antibiotics4030397,role,direct_killer,inactive: mean residual viability >=70%
+layer1,Amoxicillin,10.3390/antibiotics4030397,role,direct_killer,inactive: mean residual viability >=70%
+layer2,Daptomycin+Doxycycline+Cefuroxime d,10.3390/antibiotics7040089,compound_name,Daptomycin+Doxycycline+Cefuroxime d,Daptomycin+Doxycycline+Cefuroxime
+layer2,Daptomycin+Doxycycline+Cefuroxime,10.3390/antibiotics7040089,partner_drug,Doxycycline+Cefuroxime d,Doxycycline+Cefuroxime
+layer2,Daptomycin (Dap),10.3389/fmed.2017.00169,compound_name,Daptomycin (Dap),Daptomycin
+layer2,Cefuroxime (CefU),10.3389/fmed.2017.00169,compound_name,Cefuroxime (CefU),Cefuroxime
+layer2,Doxycycline (Dox),10.3389/fmed.2017.00169,compound_name,Doxycycline (Dox),Doxycycline
+layer2,Doxycycline+Dap+CefP,10.1371/journal.pone.0117207,compound_name,Doxycycline+Dap+CefP,Doxycycline+Daptomycin+Cefoperazone
+layer2,Doxycycline+Daptomycin+Cefoperazone,10.1371/journal.pone.0117207,partner_drug,Dap+CefP,Daptomycin+Cefoperazone
+layer2,Doxycycline+Dap+Cfz,10.1371/journal.pone.0117207,compound_name,Doxycycline+Dap+Cfz,Doxycycline+Daptomycin+Cfz
+layer2,Doxycycline+Daptomycin+Cfz,10.1371/journal.pone.0117207,partner_drug,Dap+Cfz,Daptomycin+Cfz
+layer2,Doxycycline+Dap+Smx,10.1371/journal.pone.0117207,compound_name,Doxycycline+Dap+Smx,Doxycycline+Daptomycin+Smx
+layer2,Doxycycline+Daptomycin+Smx,10.1371/journal.pone.0117207,partner_drug,Dap+Smx,Daptomycin+Smx
+layer2,Doxycycline+Dap,10.1371/journal.pone.0117207,compound_name,Doxycycline+Dap,Doxycycline+Daptomycin
+layer2,Doxycycline+Daptomycin,10.1371/journal.pone.0117207,partner_drug,Dap,Daptomycin
+layer2,Doxycycline+CefP,10.1371/journal.pone.0117207,compound_name,Doxycycline+CefP,Doxycycline+Cefoperazone
+layer2,Doxycycline+Cefoperazone,10.1371/journal.pone.0117207,partner_drug,CefP,Cefoperazone
+layer2,Dap,10.1371/journal.pone.0117207,compound_name,Dap,Daptomycin
+layer2,CefP,10.1371/journal.pone.0117207,compound_name,CefP,Cefoperazone
+layer2,Carvacrol#,10.1186/s12906-025-04855-5,compound_name,Carvacrol#,Carvacrol
+layer2,Daptomycin+Doxycycline+Cefuroxime,10.3390/antibiotics7040089,concentration,18%,"cleared: value is percent residual viability, retained in effect"
+layer2,Cinnamaldehyde,10.3390/antibiotics7040089,concentration,34%,"cleared: value is percent residual viability, retained in effect"
+layer2,Ciprofloxacin,10.2147/idr.s157847,partner_drug,,FLIP7
+layer2,Meropenem,10.2147/idr.s157847,partner_drug,,FLIP7
+layer2,Doxycycline,10.3390/antibiotics8040246,concentration,26%,"cleared: value is percent residual viability, retained in effect"
+layer2,Gentamicin,10.3390/antibiotics8040246,concentration,9%,"cleared: value is percent residual viability, retained in effect"
+layer2,Moxifloxacin,10.3390/antibiotics8040246,concentration,22%,"cleared: value is percent residual viability, retained in effect"
+layer2,Azithromycin,10.3390/antibiotics8040246,concentration,23%,"cleared: value is percent residual viability, retained in effect"
+layer2,Rifampin,10.3390/antibiotics8040246,concentration,25%,"cleared: value is percent residual viability, retained in effect"
+layer2,Daptomycin,10.3390/antibiotics8040246,concentration,8%,"cleared: value is percent residual viability, retained in effect"
+layer2,Methylene Blue,10.3390/antibiotics8040246,concentration,16%,"cleared: value is percent residual viability, retained in effect"
+layer2,Nitrofurantoin,10.3390/antibiotics8040246,concentration,18%,"cleared: value is percent residual viability, retained in effect"
+layer2,Miconazole,10.3390/antibiotics8040246,concentration,19%,"cleared: value is percent residual viability, retained in effect"
+layer2,Daptomycin,10.3389/fmed.2017.00169,concentration,22%,"cleared: value is percent residual viability, retained in effect"
+layer2,Cefuroxime,10.3389/fmed.2017.00169,concentration,55%,"cleared: value is percent residual viability, retained in effect"
+layer2,Doxycycline,10.3389/fmed.2017.00169,concentration,70%,"cleared: value is percent residual viability, retained in effect"
+layer2,Polymyxin B,10.1093/jacamr/dlaf132,partner_drug,aztreonam,aztreonam+ceftazidime/avibactam
+layer2,Doxycycline,10.1371/journal.pone.0117207,concentration,67%,"cleared: value is percent residual viability, retained in effect"
+layer2,Amoxicillin,10.1371/journal.pone.0117207,concentration,80%,"cleared: value is percent residual viability, retained in effect"
+layer2,Doxycycline+Daptomycin+Cefoperazone,10.1371/journal.pone.0117207,concentration,10%,"cleared: value is percent residual viability, retained in effect"
+layer2,Doxycycline+Daptomycin+Cfz,10.1371/journal.pone.0117207,concentration,15%,"cleared: value is percent residual viability, retained in effect"
+layer2,Doxycycline+Daptomycin+Smx,10.1371/journal.pone.0117207,concentration,18%,"cleared: value is percent residual viability, retained in effect"
+layer2,Doxycycline+Daptomycin,10.1371/journal.pone.0117207,concentration,23%,"cleared: value is percent residual viability, retained in effect"
+layer2,Doxycycline+Cefoperazone,10.1371/journal.pone.0117207,concentration,56%,"cleared: value is percent residual viability, retained in effect"
+layer2,Daptomycin,10.1371/journal.pone.0117207,concentration,55%,"cleared: value is percent residual viability, retained in effect"
+layer2,Cefoperazone,10.1371/journal.pone.0117207,concentration,61%,"cleared: value is percent residual viability, retained in effect"
+layer2,Carvacrol,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Citronellol,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Allicin,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Geraniol,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Linalool,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Eugenol,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Cinnamaldehyde,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Thymol,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Azithromycin,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Moxifloxacin,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Clarithromycin,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Clofazimine,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Rifabutin,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Rifampicin,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Ethambutol,10.1186/s12906-025-04855-5,evidence_grade,D,B: stationary-phase CFU assay
+layer2,Doxycycline,10.3390/antibiotics4030329,role,inactive,direct_killer: no colonies by day 3
