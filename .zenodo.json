@@ -63,6 +63,6 @@
     "anti-persister compounds",
     "database"
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "notes": "Code (build notebook) MIT-licensed; data CC BY-SA 3.0. Validation is AI second-pass curation, not independent human validation."
 }
